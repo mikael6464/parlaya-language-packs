@@ -1,0 +1,22 @@
+name: Verify and serve language resources
+on:
+  push:
+    paths: ['.github/workflows/packs.yml', 'publish.py', 'catalog.tsv']
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 publish.py
+      - name: Keep only catalogue-verified objects
+        run: |
+          set -euo pipefail
+          test -n "$(find packs -name '*.zip' -print -quit)"
+          git add 'packs/*.zip'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then git commit -m 'Serve verified language resources'; git push; fi
+          while read -r name hash rest; do test -f "packs/$hash.zip" || { echo "Missing $name"; exit 1; }; done < catalog.tsv
