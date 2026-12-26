@@ -1,0 +1,7 @@
+Parlaya · 60 s · Corrige un pedido en un restaurante
+
+Pediste un plato de verduras, pero te han traído otra cosa.
+
+Explica el error con amabilidad, pide un cambio y confirma qué van a hacer.
+
+Después, intercambiad los papeles y probad con otro pedido.

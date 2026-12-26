@@ -1,0 +1,7 @@
+Parlaya · 60 s · Correct a restaurant order
+
+You ordered a vegetable dish, but the server brought something else.
+
+Explain the mistake politely, ask for a replacement, and agree on what happens next.
+
+Then swap roles and try a different order.

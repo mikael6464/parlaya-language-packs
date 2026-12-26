@@ -1,0 +1,7 @@
+Parlaya · 60 s · Faire corriger sa commande
+
+Tu as commandé un plat de légumes, mais on t’apporte autre chose.
+
+Explique l’erreur poliment, demande un remplacement et confirme la solution.
+
+Puis inversez les rôles avec une nouvelle commande.

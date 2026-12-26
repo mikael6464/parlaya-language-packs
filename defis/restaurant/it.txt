@@ -1,0 +1,7 @@
+Parlaya · 60 s · Correggi un ordine al ristorante
+
+Hai ordinato un piatto di verdure, ma ti hanno portato qualcos’altro.
+
+Spiega gentilmente l’errore, chiedi un altro piatto e verifica che vi siate capiti.
+
+Poi scambiatevi i ruoli e provate con un ordine diverso.
